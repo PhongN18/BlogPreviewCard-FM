@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'FigTree';
+      background-color: #f4d04eff;
+    }
+    .container {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0 20px;
+    }
+    .card {
+      background-color: #fff;
+      border-radius: 16px;
+      border: 2px #000 solid;
+      padding: 20px;
+      max-width: 400px;
+      box-shadow: 8px 8px 0 0 #121212ff;
+
+    }
+    .img-container {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      height: 200px;
+      background-image: url('./assets/images/illustration-article.svg');
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    .card-content {
+      padding: 20px 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      color: #121212ff;
+    }
+    .card-tag {
+      background-color: #f4d04eff;
+      padding: 6px 12px;
+      font-weight: 800;
+      border-radius: 6px;
+    }
+    .card-publish {
+      font-weight: 600;
+    }
+    .card-title {
+      font-weight: 800;
+      font-size: 24px;
+    }
+    .card-content p {
+      color: #6b6b6bff;
+      line-height: 1.4;
+    }
+    .card-author {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card-author .author-img {
+      width: 32px;
+      height: 32px;
+    }
+    .card-author .author-img img  {
+      width: 100%;
+    }
+    .card-author span {
+      font-weight: 800;
+      font-size: 14px;
+    }
+    .card:hover {
+      cursor: pointer;
+    }
+    .card:hover .card-title {
+      color: #f4d04eff;
+    }
+    .attribution { position: absolute; bottom: 30px; font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="img-container">
+      </div>
+      <div class="card-content">
+        <div>
+          <span class="card-tag">Learning</span>
+        </div>
+        <span class="card-publish">Published 21 Dec 2023</span>
+        <h3 class="card-title">HTML & CSS foundations</h3>
+        <p>These languages are the backbone of every website, defining structure, content, and presentation.</p>
+        <div class="card-author">
+          <div class="author-img">
+            <img src="./assets/images/image-avatar.webp" alt="">
+          </div>
+          <span>Greg Hooper</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="https://github.com/PhongN18" target="_blank">Phong Nguyen</a>.
+    </div>
+  </div>
+
+</body>
+</html>
